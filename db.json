@@ -34,17 +34,6 @@
       "services": []
     },
     {
-      "id": "d46b",
-      "name": "projeto eclipse",
-      "budget": "1500",
-      "category": {
-        "id": "3",
-        "name": "Design"
-      },
-      "cost": 0,
-      "services": []
-    },
-    {
       "id": "7b2d",
       "name": "ProjetoXY",
       "budget": "4555",
